@@ -61,7 +61,11 @@ class ProteinMPNNRunner:
         model = self.load_model()
         if model is None:
             # Return placeholder sequences for testing
-            return self._generate_placeholders()
+            sequences = self._generate_placeholders()
+            if output_path:
+                with open(output_path, 'w') as f:
+                    json.dump({'sequences': sequences}, f, indent=2)
+            return sequences
 
         # Prepare input
         with torch.no_grad():
