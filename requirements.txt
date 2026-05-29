@@ -1,0 +1,11 @@
+# Core dependencies
+biopandas>=0.14.0
+rdkit>=2023.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+torch>=2.0.0
+torch-geometric>=2.3.0
+pyyaml>=6.0
+
+# Structure visualization (optional)
+py3dmol>=1.8.0
